@@ -1,6 +1,6 @@
 // --- CONFIGURATION ---
 // !! REPLACE THIS with your actual published Google Sheet CSV link !!
-const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSosfBP3StMyRUzwI0tUZPsLjPVH1zePCz8gZbTMOzjOvnonbmNCoy5VT46UxO0qdqb-Wm9EqTpXp8y/pub?gid=584765706&single=true&output=csv'; 
+const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSosfBP3StMyRUzwI0tUZPsLjPVH1zePCz8gZbTMOzjOvnonbmNCoy5VT46UxO0qdqb-Wm9EqTpXp8y/pub?gid=1882191854&single=true&output=csv'; 
 const STATION_COLUMN_NAME = 'Station';
 const DATE_COLUMN_NAME = 'Date'; 
 const REFRESH_INTERVAL_MS = 10000; // CHANGED: 10 seconds = 10,000 milliseconds
